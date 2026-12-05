@@ -65,7 +65,7 @@ author:
       url: "https://www.linkedin.com/in/tommyttthach/"
 
 footer:
-  since: 2026
+  # since: 2026
   links:
     - label: "GitHub"
       icon: "fab fa-fw fa-github"
