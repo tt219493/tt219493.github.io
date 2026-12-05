@@ -55,7 +55,7 @@ plugins:
 author:
   name   : "Tommy Thach"
   avatar : "/assets/images/pfp.jpg"
-  # bio    : "My awesome biography constrained to a sentence or two goes here."
+  bio    : ""
   links:
     - label: "GitHub"
       icon: "fab fa-fw fa-github"
