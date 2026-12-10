@@ -73,6 +73,9 @@ footer:
     - label: "LinkedIn"
       icon: "fab fa-linkedin"
       url: "https://www.linkedin.com/in/tommyttthach/"
+
+atom_feed:
+  hide: true
       
 defaults:
   # _posts
