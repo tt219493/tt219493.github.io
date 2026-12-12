@@ -17,3 +17,7 @@ categories_blog:
 tags_jekyll:
   - title: "Jekyll"
     url: /tags/#Jekyll
+
+tags_jekyll_v2:
+  - children: "Jekyll2"
+    url: /tags/#Jekyll
