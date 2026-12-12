@@ -13,3 +13,16 @@ tags_jekyll:
 tags_readability:
   - title: "readability"
     url: /tags/#readability
+
+tags_update:
+  - title: "update"
+    url: /tags/#update
+
+tags_random:
+  - title: "random"
+    url: /tags/#random
+
+tags_test:
+  - title: "test"
+    url: /tags/#test
+
