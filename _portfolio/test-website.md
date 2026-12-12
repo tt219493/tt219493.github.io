@@ -12,8 +12,13 @@ sidebar:
   - title: "Responsibilities"
     text: "Reuters try PR stupid commenters should isn't a business model"
   - title: Tags
-    text: Jekyll
-    url: /tags/#Jekyll
+    children: 
+      - title: Jekyll
+        url: /tags/#Jekyll
+  - title: Categories
+    children: 
+      - title: Jekyll
+        url: /categories/#Blog
 
 tags: 
   - Jekyll
@@ -28,6 +33,7 @@ link: https://github.com
 
 # Test - Heading 1.1
 ## Test - Heading 2.1
+Test - Text
 ### Test - Heading 3.1
 Test - Text
 
