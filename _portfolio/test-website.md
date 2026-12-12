@@ -25,11 +25,16 @@ sidebar:
   - title: Tags v2
     nav: 
       - tags_jekyll
+      - tags_readability
+  
+  - title: Tags v3
       - tags_jekyll_v2
+      - tags_readability_v2
 
 
 tags: 
   - Jekyll
+  - readability
 categories:
   - Blog
 

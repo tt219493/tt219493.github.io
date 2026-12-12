@@ -18,6 +18,17 @@ tags_jekyll:
   - title: "Jekyll"
     url: /tags/#Jekyll
 
+tags_readability:
+  - title: "readability"
+    url: /tags/#readability
+
+
 tags_jekyll_v2:
-  - children: "Jekyll2"
-    url: /tags/#Jekyll
+  - children: 
+      - title: "Jekyll2"
+        url: /tags/#Jekyll
+
+tags_readability_v2:
+  - children: 
+      - title: "readability2"
+        url: /tags/#readability
