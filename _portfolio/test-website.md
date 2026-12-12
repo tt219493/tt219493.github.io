@@ -11,24 +11,16 @@ sidebar:
     text: "Designer, Front-End Developer"
   - title: "Responsibilities"
     text: "Reuters try PR stupid commenters should isn't a business model"
-  - title: Tags
-    children: 
-      - title: Jekyll
-        url: /tags/#Jekyll
   - title: Categories
-    children: 
-      - title: Jekyll
-        url: /categories/#Blog
-  - title: Categories v2
     nav: "categories_blog"
-  - title: Tags v2
+  - title: Tags
     nav: 
       - tags_jekyll
       - tags_readability
-  - title: Tags v4
+  - title: Tags v2
     text: |
       [Jekyll](https://tt219493.github.io/tags/#Jekyll)  
-      [readability](/tags/#readability).      
+      [readability](/tags/#readability)      
 
 
 tags: 
