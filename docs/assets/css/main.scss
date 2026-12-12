@@ -44,7 +44,8 @@ search: false
   margin-top: 0.25em;
 }
 
-/* Adjust recent post titles on archive/home lists */
-.archive__item-title {
-  font-size: 1.5rem; // 22px
+.layout--home {
+  .page__title {
+    font-size: 1.5em;
+  }
 }
