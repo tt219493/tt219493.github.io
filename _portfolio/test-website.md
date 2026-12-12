@@ -20,6 +20,11 @@ sidebar:
       - title: Jekyll
         url: /categories/#Blog
 
+  - title: Categories v2
+    nav: "categories_blog"
+  - title: Tags v2
+    nav: "tags_jekyll"
+
 tags: 
   - Jekyll
 categories:

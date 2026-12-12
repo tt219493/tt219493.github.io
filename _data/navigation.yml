@@ -10,3 +10,10 @@ main:
   - title: "About"
     url: /about/
     
+categories_blog:
+  - title: "Blog"
+    url: /categories/#Blog
+
+tags_jekyll:
+  - title: "Jekyll"
+    url: /tags/#Jekyll
