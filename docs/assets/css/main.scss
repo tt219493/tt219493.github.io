@@ -46,6 +46,9 @@ search: false
 
 .layout--home {
   .archive__item .page__taxonomy {
+    font-size: 0.5em;
+    margin-top: 0.1em;
+
     @include breakpoint($small) {
       font-size: 0.25em;
       margin-top: 0.05em;
