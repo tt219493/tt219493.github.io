@@ -49,13 +49,13 @@ search: false
     font-size: 1.5em;
     margin: 0.5em 0 0.5em;
   }
+}
 
-  .entries-grid {
-    @include breakpoint($small) {
-      grid-template-columns: repeat(2, 1fr);
-    }
-    @include breakpoint($medium) {
-      grid-template-columns: repeat(2, 1fr);
-    }
+.entries-grid {
+  @include breakpoint($small) {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  @include breakpoint($medium) {
+    grid-template-columns: repeat(2, 1fr);
   }
 }
