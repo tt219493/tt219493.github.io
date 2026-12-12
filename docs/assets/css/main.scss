@@ -52,7 +52,7 @@ search: false
 
   .entries-grid {
     display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 0.75rem;
 
     @include breakpoint($medium) {
@@ -65,6 +65,11 @@ search: false
       margin-left: 0;
       margin-right: 0;
       clear: none;
+
+      .archive__item-excerpt {
+        display: block;
+        font-size: $type-size-6;
+      }
     }
 
     .archive__item-teaser {
