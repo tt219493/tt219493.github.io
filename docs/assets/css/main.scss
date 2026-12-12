@@ -41,17 +41,17 @@ search: false
 /* Archive Item Taxonomy (categories, tags, etc.) */
 .archive__item .page__taxonomy {
   font-size: 0.6em;
-  margin-top: 0.125em;
+  margin-top: 0.1em;
 }
 
 .layout--home {
   .archive__item .page__taxonomy {
-    font-size: 0.35em;
-    margin-top: 0.0625em;
+    font-size: 0.4em;
+    margin-top: 0.05em;
 
     @include breakpoint($medium) {
         font-size: 0.6em;
-        margin-top: 0.125em;
+        margin-top: 0.1em;
     }
   }
 
