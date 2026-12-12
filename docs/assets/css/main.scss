@@ -70,12 +70,13 @@ search: false
 }
 
 .archive__item-teaser {
+  aspect-ratio: 16 / 9;
   width: 100%;
   max-height: none;
-  aspect-ratio: 16 / 9;
   overflow: hidden;
 
   img {
+    aspect-ratio: 16 / 9;
     width: 100%;
     height: 100%;
     object-fit: cover;
