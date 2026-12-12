@@ -21,14 +21,3 @@ tags_jekyll:
 tags_readability:
   - title: "readability"
     url: /tags/#readability
-
-
-tags_jekyll_v2:
-  - children: 
-      - title: "Jekyll2"
-        url: /tags/#Jekyll
-
-tags_readability_v2:
-  - children: 
-      - title: "readability2"
-        url: /tags/#readability

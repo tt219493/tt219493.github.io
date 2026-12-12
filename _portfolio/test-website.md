@@ -25,13 +25,10 @@ sidebar:
     nav: 
       - tags_jekyll
       - tags_readability
-  - title: Tags v3
-    nav:
-      - tags_jekyll_v2
-      - tags_readability_v2
-  #- title: Tags v4
-  #  text: [Jekyll](https://tt219493.github.io/tags/#Jekyll)
-      
+  - title: Tags v4
+    text: |
+      [Jekyll](https://tt219493.github.io/tags/#Jekyll)  
+      [readability](/tags/#readability).      
 
 
 tags: 
