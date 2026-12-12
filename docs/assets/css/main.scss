@@ -43,3 +43,8 @@ search: false
   font-size: 0.5em;
   margin-top: 0.25em;
 }
+
+/* Adjust recent post titles on archive/home lists */
+.archive__item-title {
+  font-size: 1.25rem; // 22px
+}
