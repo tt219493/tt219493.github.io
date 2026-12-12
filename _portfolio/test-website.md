@@ -33,8 +33,7 @@ sidebar:
       - tags_readability_v2
 
   - title: Tags v4
-    text: [Jekyll](https://tt219493.github.io/tags/#Jekyll)  
-    [readability](/tags/#readability)
+    text: [Jekyll](https://tt219493.github.io/tags/#Jekyll)  [readability](/tags/#readability)
       
 
 
