@@ -19,7 +19,7 @@ title: "Tommy Thach"
 title_separator: " | "
 name: "Tommy Thach"
 description: >- # this means to ignore newlines until "baseurl:"
-teaser: /assets/images/unsplash-gallery-image-3-th.jpg
+teaser: /assets/images/unsplash-gallery-image-3-th-16-9.jpg
 github_username: tt219493
 minimal_mistakes_skin: contrast #default
 search: true
