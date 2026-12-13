@@ -115,3 +115,8 @@ search: false
     display: block;
   }
 }
+
+/* Remove space specifically when one header immediately follows another */
+h1 + h2, h2 + h3, h3 + h4 {
+  margin-top: 0;
+}
