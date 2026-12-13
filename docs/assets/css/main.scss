@@ -42,7 +42,7 @@ search: false
   margin-bottom: 0.9em;
   
   @include breakpoint($medium) {
-    margin-bottom: 1.1em;
+    margin-bottom: 1.2em;
   }
 }
 
@@ -66,15 +66,6 @@ search: false
   .archive__subtitle {
     font-size: 1.5em;
     margin: 0.5em 0 0.5em;
-  }
-
-  /* Home Page Archive Item Taxonomy (categories, tags, etc.) */
-  .archive__item .page__taxonomy {
-    font-size: 0.4em;
-
-    @include breakpoint($medium) {
-        font-size: 0.6em;
-    }
   }
 
   /* Home Page Grid (3-column layout) */
