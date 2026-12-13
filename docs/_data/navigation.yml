@@ -6,22 +6,6 @@ main:
   - title: "Tags"
     url: /tags/
     
-tags_jekyll:
-  - title: "Jekyll"
-    url: /tags/#Jekyll
-
-tags_readability:
-  - title: "readability"
-    url: /tags/#readability
-
-tags_update:
-  - title: "update"
-    url: /tags/#update
-
-tags_random:
-  - title: "random"
-    url: /tags/#random
-
 tags_test:
   - title: "test"
     url: /tags/#test
