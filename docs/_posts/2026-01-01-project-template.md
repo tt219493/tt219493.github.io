@@ -2,8 +2,8 @@
 title: "Project Template"
 excerpt: "Short description discussing high level goal / purpose of the project."
 
-#tags: 
-    # 
+tags: 
+  - test 
 
 #header:
   #image: /assets/images/*.jpg
@@ -15,35 +15,35 @@ sidebar:
     text: "Describe the motivating problem"
   - title: "Skills"
     text: "List of skills used"
-  #- title: Tags
-    #nav: 
-    #  - 
+  - title: Tags
+    nav: 
+      - tags_test 
 
 #link: https://*.com
 ---
 
-# Overview
-## Motivation
+## Overview
+### Motivation
 
 More length description of motivating problem
 
-## Approach
-### Goal
+### Approach
+#### Goal
 Describe goal of the problem
 
-### Skills & Dataset
+#### Skills & Dataset
 Skills, platforms, software, datasets
 
-### Outline of Methodology
+#### Outline of Methodology
 * Bullet points for steps taken
 
-# Full Methodology
+## Full Methodology
 Discuss steps taken + include any images
 
-# Results
+## Results
 Discuss outcomes and results
 
-# Discussion
+## Discussion
 Interpret results & discuss future endeavors
 
 [link](#)
