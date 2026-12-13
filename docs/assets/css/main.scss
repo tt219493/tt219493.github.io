@@ -39,7 +39,7 @@ search: false
 }
 
 .entries-grid .grid__item .archive__item-excerpt {
-  margin-bottom: 0.9em;
+  margin-bottom: 1em;
   
   @include breakpoint($medium) {
     margin-bottom: 1.2em;
