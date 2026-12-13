@@ -68,6 +68,15 @@ search: false
     margin: 0.5em 0 0.5em;
   }
 
+  /* Home Page Archive Item Taxonomy (categories, tags, etc.) */
+  .archive__item .page__taxonomy {
+    font-size: 0.5em;
+
+    @include breakpoint($medium) {
+        font-size: 0.6em;
+    }
+  }
+
   /* Home Page Grid (3-column layout) */
   .entries-grid {
     display: grid;
