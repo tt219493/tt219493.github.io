@@ -41,7 +41,6 @@ search: false
 /* Archive Item Taxonomy (categories, tags, etc.) */
 .archive__item .page__taxonomy {
   font-size: 0.6em;
-  margin-top: 0.1em;
 }
 
 /* Home Page Layout*/
@@ -55,11 +54,9 @@ search: false
   /* Home Page Archive Item Taxonomy (categories, tags, etc.) */
   .archive__item .page__taxonomy {
     font-size: 0.4em;
-    margin-top: 0.05em;
 
     @include breakpoint($medium) {
         font-size: 0.6em;
-        margin-top: 0.1em;
     }
   }
 
@@ -117,6 +114,17 @@ search: false
 }
 
 /* Remove space specifically when one header immediately follows another */
-h1 + h2, h2 + h3, h3 + h4 {
+h1 + h2, h2 + h3, h3 + h4, h2 + h2, hr + h2 {
+  margin-top: 0;
+}
+
+/* Remove line under tags in sidebar */
+.nav__list .nav__items .nav__sub-title {
+  border-bottom: none;
+  padding: 0 0.25rem;
+}
+
+/* Remove spacing between sidebar header and tags */
+.sidebar h3 + .nav__list {
   margin-top: 0;
 }
