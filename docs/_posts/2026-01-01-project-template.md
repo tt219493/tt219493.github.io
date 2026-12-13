@@ -15,9 +15,10 @@ sidebar:
     text: "Describe the motivating problem"
   - title: "Skills"
     text: "List of skills used"
-  - title: Tags
-    nav: 
-      - tags_test 
+    
+  #- title: Tags
+  #  nav: 
+  #    - tags_test 
 
 #link: https://*.com
 ---
