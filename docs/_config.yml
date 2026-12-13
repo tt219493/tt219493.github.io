@@ -59,7 +59,7 @@ plugins:
 
 author:
   name   : "Tommy Thach"
-  avatar : "/assets/images/pfp2.jpg"
+  avatar : "/assets/images/profile/pfp2.jpg"
   bio    : ""
   links:
     - label: "GitHub"
