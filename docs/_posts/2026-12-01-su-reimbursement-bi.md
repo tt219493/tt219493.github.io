@@ -15,8 +15,8 @@ sidebar:
   - title: "Purpose"
     text: |
       <ul style="padding-left: 0; list-style-position: inside;">
-        <li>Illustrate the unequal distribution of reimbursements between super-utilizers and the general population</li>
-        <li>Illustrate the prevalence of key demographic characteristics of super-utilizers</li>
+        <li>Illustrate the unequal distribution of reimbursements between super-utilizers and the general population.</li>
+        <li>Illustrate the prevalence of key demographic characteristics of super-utilizers.</li>
         <li>Demonstrate experience with Power BI, Power Query, and DAX.</li>
       </ul>
   - title: "Problem"
@@ -34,15 +34,21 @@ link: https://app.powerbi.com/view?r=eyJrIjoiMGExMjRjODgtMTkxOS00NWI3LThiN2YtZjI
 
 ## Overview
 ### Motivation
-
-More length description of motivating problem
+A large percentage of healthcare spending are used on a small population called "super-utilizers". Addressing the issue of super-utilizers is an important aspect in reducing healthcare spending and fixing other downstream problems caused by this population. 
 
 ### Approach
+This project will define super-utilizers as the beneficiaries in the top 10% of reimbursements/spending and the general population as the other 90%.
 #### Goal
-Describe goal of the problem
+This project will focus on quantifying and visualizing the issue of super-utilizers and their key demographic characteristics.   
+By creating a dashboard using Power BI, this project aims to illustrate the severity of the issue and help identify the populations most at risk for high utilization.
+#### Skills Used
+* ETL using `Power Query`
+* Analysis using measures created with `DAX`
+* Dashboard visualization using `Power BI`
+#### Dataset
+CMS Medicare Claims Synthetic Public Use Files, 2008-2010 Data Entrepreneurs (DE-SynPUF)  
+[2008 Beneficiary Summary File, Sample 1](https://www.cms.gov/data-research/statistics-trends-and-reports/medicare-claims-synthetic-public-use-files/cms-2008-2010-data-entrepreneurs-synthetic-public-use-file-de-synpuf/de10-sample-1)
 
-#### Skills & Dataset
-Skills, platforms, software, datasets
 
 #### Outline of Methodology
 * Bullet points for steps taken
