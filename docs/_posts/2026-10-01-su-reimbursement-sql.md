@@ -1,6 +1,6 @@
 ---
 title: "Super-Utilizer Analysis: Medicare Reimbursement SQL Analysis"
-excerpt: "Exploring synthetic Medicare dataset from CMS to quantify the issue of super-utilizers and distinguish their traits using SQL and SQL Server"
+excerpt: "Exploring synthetic Medicare dataset from CMS to quantify the issue of super-utilizers and distinguish their traits using SQL and SQL Server."
 
 tags: 
   - Data Analysis
@@ -24,11 +24,15 @@ sidebar:
       "Super-utilizers" are a small subset of the population that account for a large percentage of healthcare spending.
   - title: "Skills Used"
     text: "Data Analysis, EDA, SQL, SQL Server"
+  - title: "Key Findings"
+    text: "..."
     
 # link: 
 ---
 
 ---
+{% include figure image_path="/assets/projects/su-reimbursement-sql/11A_pr_teaser.png" %}
+
 ## Overview
 ### Motivation
 A large percentage of healthcare spending are used on a small population called "super-utilizers". Addressing the issue of super-utilizers is an important aspect in reducing healthcare spending and fixing other downstream problems caused by this population. 
@@ -49,8 +53,10 @@ CMS Medicare Claims Synthetic Public Use Files, 2008-2010 Data Entrepreneurs (DE
 #### Outline
 * ...
 
+### Summary of Results
 [Link to Github](https://github.com/tt219493/super-utilizer-reimbursement-analysis-sql)  
 
+* ...
 
 <!--
 ## Methodology

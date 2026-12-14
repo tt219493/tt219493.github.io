@@ -24,6 +24,8 @@ sidebar:
       "Super-utilizers" are a small subset of the population that account for a large percentage of healthcare spending.
   - title: "Skills Used"
     text: "Data Analysis, Visualization, Power BI, Power Query, DAX"
+  - title: "Key Findings"
+    text: "..."
     
 link: https://app.powerbi.com/view?r=eyJrIjoiMGExMjRjODgtMTkxOS00NWI3LThiN2YtZjI0MGExMDVkYjI4IiwidCI6IjdiZjVmZmQwLWIwODQtNDA3NC1iOTYzLThhNWI1YWNmZThlNSJ9
 ---
@@ -59,8 +61,12 @@ CMS Medicare Claims Synthetic Public Use Files, 2008-2010 Data Entrepreneurs (DE
 * Find prevalence of demographic characteristics in both population groups
 * Calculate prevalence ratio with a 95% confidence interval to show changes in prevalence for different characteristics
 
+
+### Summary of Results
 [Link to Github](https://github.com/tt219493/super-utilizer-reimbursement-analysis-bi)  
 [Link to Dashboard](https://app.powerbi.com/view?r=eyJrIjoiMGExMjRjODgtMTkxOS00NWI3LThiN2YtZjI0MGExMDVkYjI4IiwidCI6IjdiZjVmZmQwLWIwODQtNDA3NC1iOTYzLThhNWI1YWNmZThlNSJ9)
+
+* ...
 
 <!--
 ## Methodology
