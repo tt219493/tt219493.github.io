@@ -141,3 +141,10 @@ h1 + h2, h2 + h3, h3 + h4, h2 + h2, hr + h2 {
   padding: 0 0.1rem;
 }
 
+
+/* Add extra space between left sidebar and main text */
+.sidebar {
+  @include breakpoint($large) {
+    padding-right: 1em; 
+  }
+}

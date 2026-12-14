@@ -1,32 +1,37 @@
 ---
 title: "Super-Utilizer Analysis: Medicare Reimbursement Dashboard"
-excerpt: "Visualizing the concentration of reimbursements among top utilizers and their key characteristics using Power BI"
+excerpt: "Visualizing the concentration of reimbursements among top utilizers and their key characteristics using Power BI."
 
 tags: 
   - Data Analysis
   - Visualization
   - Power BI
-  - PowerQuery
+  - Power Query
   - DAX 
 
 header:
-  #image: /assets/images/*.jpg
   teaser: /assets/projects/su-reimbursement-bi/super_utilizer_reimbursement_analysis_1.png
 sidebar:
   - title: "Purpose"
     text: |
-      * Illustrate the issue of super-utilizers by showing the unequal distribution of reimbursements and making comparisons to the general population
-      * Illustrate key demographic characteristics of super-utilizers by comparing the prevalence of these characteristics with the general population
-      * Demonstrate skills and experience with Power BI, PowerQuery, and DAX.
+      <ul style="padding-left: 0; list-style-position: inside;">
+        <li>Illustrate the unequal distribution of reimbursements between super-utilizers and the general population</li>
+        <li>Illustrate the prevalence of key demographic characteristics of super-utilizers</li>
+        <li>Demonstrate experience with Power BI, Power Query, and DAX.</li>
+      </ul>
   - title: "Problem"
-    text: "Large percentages of healthcare spending are often accounted for by a small portion of the population called 'super-utilizers'. Addressing the issue of super-utilizers could help reduce spending and other related problems."
+    text: |
+      "Super-utilizers" are a small subset of the population that account for a large percentage of healthcare spending.
   - title: "Skills Used"
-    text: "Data Analysis, Visualization, Power BI, PowerQuery, DAX"
+    text: "Data Analysis, Visualization, Power BI, Power Query, DAX"
     
 link: https://app.powerbi.com/view?r=eyJrIjoiMGExMjRjODgtMTkxOS00NWI3LThiN2YtZjI0MGExMDVkYjI4IiwidCI6IjdiZjVmZmQwLWIwODQtNDA3NC1iOTYzLThhNWI1YWNmZThlNSJ9
 ---
 
 ---
+
+<iframe title="super_utilizer_reimbursement_analysis" width="600" height="373.5" src="https://app.powerbi.com/view?r=eyJrIjoiMGExMjRjODgtMTkxOS00NWI3LThiN2YtZjI0MGExMDVkYjI4IiwidCI6IjdiZjVmZmQwLWIwODQtNDA3NC1iOTYzLThhNWI1YWNmZThlNSJ9" frameborder="0" allowFullScreen="true"></iframe>
+
 ## Overview
 ### Motivation
 
