@@ -41,14 +41,16 @@ This project will define super-utilizers as the beneficiaries in the top 10% of 
 #### Goal
 This project will focus on quantifying and visualizing the issue of super-utilizers and their key demographic characteristics.   
 By creating a dashboard using Power BI, this project aims to illustrate the severity of the issue and help identify the populations most at risk for high utilization.
-#### Skills Used
+#### Skills
 * ETL using `Power Query`
 * Analysis using measures created with `DAX`
 * Dashboard visualization using `Power BI`
+
+
 #### Dataset
 CMS Medicare Claims Synthetic Public Use Files, 2008-2010 Data Entrepreneurs (DE-SynPUF)  
 [2008 Beneficiary Summary File, Sample 1](https://www.cms.gov/data-research/statistics-trends-and-reports/medicare-claims-synthetic-public-use-files/cms-2008-2010-data-entrepreneurs-synthetic-public-use-file-de-synpuf/de10-sample-1)
-
+(116,353 beneficiaries)
 
 #### Outline of Methodology
 * Bullet points for steps taken
