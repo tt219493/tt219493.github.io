@@ -78,7 +78,8 @@ search: false
 
   /* Archive Item Taxonomy (categories, tags, etc.) */
   .archive__item .page__taxonomy {
-    font-size: 0.5em;
+    font-size: 0.45em;
+    margin: 0.25em 0;
     strong {
       margin-inline-end: 0.5em;
     }
