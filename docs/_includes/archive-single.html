@@ -28,6 +28,17 @@
     {% include page__meta.html locale=locale type=include.type %}
     {% if post.excerpt %}<p class="archive__item-excerpt p-summary" itemprop="description">{{ post.excerpt | markdownify | strip_html | truncate: 160 }}</p>{% endif %}
 
+    {% if post.categories.size > 0 %}
+      <p class="page__taxonomy">
+        <strong><i class="fas fa-fw fa-folder-open" aria-hidden="true"></i> {{ site.data.ui-text[site.locale].categories_label | default: "Categories:" }} </strong>
+        <span itemprop="keywords">
+        {% for category in post.categories %}
+          <a href="{{ category | slugify | prepend: '/categories/#' | relative_url }}" class="page__taxonomy-item p-category" rel="category">{{ category }}</a>{% unless forloop.last %}<span class="sep">, </span>{% endunless %}
+        {% endfor %}
+        </span>
+      </p>
+    {% endif %}
+
     {% if post.tags.size > 0 %}
       <p class="page__taxonomy">
         <strong><i class="fas fa-fw fa-tags" aria-hidden="true"></i> {{ site.data.ui-text[site.locale].tags_label | default: "Tags:" }} </strong>
