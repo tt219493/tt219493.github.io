@@ -102,16 +102,6 @@ search: false
 
     .archive__item-teaser {
       width: 100%;
-      max-height: none;
-      aspect-ratio: 16 / 9;
-      overflow: hidden;
-
-      img {
-        width: 100%;
-        height: 100%;
-        object-fit: cover;
-        display: block;
-      }
     }
   }
 }
@@ -121,12 +111,14 @@ search: false
   max-height: none;
   aspect-ratio: 16 / 9;
   overflow: hidden;
+  border: 0.075em solid #e6e6e6;
 
   img {
     width: 100%;
     height: 100%;
     object-fit: contain;
     display: block;
+    background-color: #e6e6e6;
   }
 }
 
