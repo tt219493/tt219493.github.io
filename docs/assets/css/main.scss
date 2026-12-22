@@ -5,8 +5,15 @@ search: false
 
 @charset "utf-8";
 
+// Override default sidebar widths (defaults are 200px and 300px)
+$right-sidebar-width-narrow: 150px;
+$right-sidebar-width: 200px;
+
 @import "minimal-mistakes/skins/{{ site.minimal_mistakes_skin | default: 'default' }}"; // skin
 @import "minimal-mistakes"; // main partials
+
+
+
 
 /* Main TOC container */
 .toc {
