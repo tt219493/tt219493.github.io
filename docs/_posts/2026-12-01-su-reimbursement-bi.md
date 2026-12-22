@@ -7,8 +7,6 @@ categories:
   - Visualization
 
 tags: 
-  - Data Analysis
-  - Visualization
   - Power BI
   - Power Query
   - DAX 

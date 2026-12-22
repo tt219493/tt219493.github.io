@@ -2,13 +2,14 @@
 title: "Predicting Protein Secondary Structure using Deep Learning"
 excerpt: "Predicting a protein's secondary structure only given a string of amino acids."
 
-tags: 
+categories:
   - Deep Learning
   - Machine Learning
   - Classification
-  - Fine-tuning
+
+tags: 
   - Python
-  - Pytorch
+  - PyTorch
 
 header:
   # teaser: /assets/projects/*.png

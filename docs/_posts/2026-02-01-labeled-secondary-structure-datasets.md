@@ -2,11 +2,12 @@
 title: "Creating Labeled Protein Secondary Structure Datasets for Machine Learning"
 excerpt: "Outputs accurately labeled protein secondary structure datasets given a file containing protein IDs."
 
-tags: 
+categories:
   - Data Integration
+
+tags: 
   - Python
-  - Pandas / Polars
-  - Dataframes
+  - Pandas
 
 header:
   # teaser: /assets/projects/*.png

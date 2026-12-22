@@ -2,9 +2,11 @@
 title: "Super-Utilizer Analysis: Medicare Reimbursement SQL Analysis"
 excerpt: "Exploring synthetic Medicare dataset from CMS to quantify the issue of super-utilizers and distinguish their traits using SQL and SQL Server."
 
-tags: 
+categories:
   - Data Analysis
-  - EDA
+  - Exploration
+
+tags: 
   - SQL
   - SQL Server
 

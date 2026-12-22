@@ -2,15 +2,17 @@
 title: "Predicting Cancer Type Using Machine Learning"
 excerpt: "Predicting TCGA cancer type from gene expression data using machine learning."
 
-tags: 
+categories:
   - Machine Learning
   - Classification
+
+tags: 
   - Python
-  - Pytorch
+  - PyTorch
   - Scikit-learn
   - Matplotlib
   - SQL
-  - BigQuery
+  - Google BigQuery
 
 
 header:
