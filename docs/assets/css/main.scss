@@ -158,7 +158,7 @@ search: false
 .narrow-sidebar {
   // defaults are 200px and 300px
   $custom-sidebar-narrow: 200px;
-  $custom-sidebar-wide: 200px;
+  $custom-sidebar-wide: 225px;
 
   .sidebar {
     @include breakpoint($large) {
