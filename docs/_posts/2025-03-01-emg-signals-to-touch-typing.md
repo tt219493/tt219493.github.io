@@ -3,13 +3,12 @@ title: "Translating EMG Signals for Touch Typing"
 excerpt: "Translating EMG signals to touch typing."
 
 tags: 
-  - Deep Learning
   - Machine Learning
   - Python
   - Pytorch
 
 header:
-  # teaser: /assets/projects/*.png
+  teaser: /assets/projects/emg2qwerty/emg2qwerty_teaser.png
 sidebar:
   - title: "Purpose" 
     text: |

@@ -7,7 +7,7 @@ tags:
   - Julia
 
 header:
-  # teaser: /assets/projects/*.png
+  teaser: /assets/projects/emg2qwerty/emg2qwerty_teaser_16_9.png
 sidebar:
   - title: "Purpose" 
     text: |
