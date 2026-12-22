@@ -2,6 +2,10 @@
 title: "Super-Utilizer Analysis: Medicare Reimbursement Dashboard"
 excerpt: "Visualizing the concentration of reimbursements among top utilizers and their key characteristics using Power BI."
 
+categories:
+  - Data Analysis
+  - Visualization
+
 tags: 
   - Data Analysis
   - Visualization
