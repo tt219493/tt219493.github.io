@@ -55,19 +55,6 @@ search: false
     }
   }
 
-  /* Archive Item Taxonomy (categories, tags, etc.) */
-  .archive__item .page__taxonomy {
-    font-size: 0.55em;
-    strong {
-      margin-inline-end: 0.5em;
-    }
-    .page__taxonomy-item {
-      margin-inline-end: 0.275em;
-      margin-bottom: 0.55em;
-      padding: 0.375em 0.75em;
-    }
-  }
-
     /* Teaser image changes */
   .archive__item-teaser {
     max-height: none;
@@ -84,6 +71,20 @@ search: false
     }
   }
 }
+
+/* Archive Item Taxonomy (categories, tags, etc.) */
+.archive__item .page__taxonomy {
+  font-size: 0.5em;
+  strong {
+    margin-inline-end: 0.5em;
+  }
+  .page__taxonomy-item {
+    margin-inline-end: 0.275em;
+    margin-bottom: 0.55em;
+    padding: 0.375em 0.75em;
+  }
+}
+
 
 /* Home Page Layout*/
 .layout--home {
@@ -113,7 +114,7 @@ search: false
       .archive__item-excerpt {
         display: block;
       }
-      
+
       .archive__item-teaser {
         width: 100%;
         max-height: none;
