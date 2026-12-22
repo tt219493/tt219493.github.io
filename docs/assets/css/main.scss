@@ -38,16 +38,21 @@ search: false
   background-color: #e2e4e5;
 }
 
+/* Archive Page Title */
+.archive .page__title {
+  font-size: 1.4em;
+}
+
 /* Grid Items */
-.entries-grid .grid__item { 
+.grid__item { 
   /* Archive Item Title */
   .archive__item-title {
-    font-size: 0.9em;
+    font-size: 0.85em;
   }
 
   /* Archive Item Excerpt */
   .archive__item-excerpt {
-    font-size: 0.7em;
+    font-size: 0.65em;
     margin-bottom: 1em;
     
     @include breakpoint($medium) {
@@ -70,27 +75,28 @@ search: false
       background-color: #e6e6e6;
     }
   }
+
+  /* Archive Item Taxonomy (categories, tags, etc.) */
+  .archive__item .page__taxonomy {
+    font-size: 0.5em;
+    strong {
+      margin-inline-end: 0.5em;
+    }
+    .page__taxonomy-item {
+      margin-inline-end: 0.275em;
+      margin-bottom: 0.55em;
+      padding: 0.375em 0.75em;
+    }
+  }
 }
 
-/* Archive Item Taxonomy (categories, tags, etc.) */
-.archive__item .page__taxonomy {
-  font-size: 0.5em;
-  strong {
-    margin-inline-end: 0.5em;
-  }
-  .page__taxonomy-item {
-    margin-inline-end: 0.275em;
-    margin-bottom: 0.55em;
-    padding: 0.375em 0.75em;
-  }
-}
 
 
 /* Home Page Layout*/
 .layout--home {
   /* Home Page Header */
   .archive__subtitle {
-    font-size: 1.5em;
+    font-size: 1.4em;
     margin: 0.5em 0 0.5em;
   }
 
@@ -111,7 +117,12 @@ search: false
       margin-right: 0;
       clear: none;
 
+      .archive__item-title {
+        font-size: 0.9em;
+      }
+
       .archive__item-excerpt {
+        font-size: 0.7em;
         display: block;
       }
 
@@ -143,6 +154,48 @@ search: false
   }
 }
 
+/* Narrow Sidebar Layout */
+.narrow-sidebar {
+  // defaults are 200px and 300px
+  $custom-sidebar-narrow: 200px;
+  $custom-sidebar-wide: 250px;
+
+  .sidebar {
+    @include breakpoint($large) {
+      width: calc(#{$custom-sidebar-narrow} - 1em);
+    }
+
+    @include breakpoint($x-large) {
+      width: calc(#{$custom-sidebar-wide} - 1em);
+    }
+
+    // Shrink author avatar (default max-width is 110px)
+    .author__avatar img {
+      max-width: 80px; 
+    }
+
+    // Shrink author name and bio font sizes
+    .author__name {
+      font-size: 0.9em;
+    }
+
+    .author__bio,
+    .author__urls a {
+      font-size: 0.75em;
+    }
+  }
+
+  // Expand the main post feed to reclaim the leftover space
+  .archive {
+    @include breakpoint($large) {
+      width: calc(100% - #{$custom-sidebar-narrow});
+    }
+
+    @include breakpoint($x-large) {
+      width: calc(100% - #{$custom-sidebar-wide});
+    }
+  }
+}
 
 /* Remove space specifically when one header immediately follows another */
 h1 + h2, h2 + h3, h3 + h4, h2 + h2, hr + h2 {
@@ -162,3 +215,4 @@ h1 + h2, h2 + h3, h3 + h4, h2 + h2, hr + h2 {
     padding-right: 1em; 
   }
 }
+
