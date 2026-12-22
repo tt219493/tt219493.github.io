@@ -158,7 +158,7 @@ search: false
 .narrow-sidebar {
   // defaults are 200px and 300px
   $custom-sidebar-narrow: 200px;
-  $custom-sidebar-wide: 250px;
+  $custom-sidebar-wide: 200px;
 
   .sidebar {
     @include breakpoint($large) {
@@ -169,24 +169,12 @@ search: false
       width: calc(#{$custom-sidebar-wide} - 1em);
     }
 
-    // Shrink author avatar (default max-width is 110px)
-    .author__avatar img {
-      max-width: 80px; 
-    }
-
-    // Shrink author name and bio font sizes
-    .author__name {
-      font-size: 0.9em;
-    }
-
-    .author__bio,
-    .author__urls a {
-      font-size: 0.75em;
-    }
   }
 
   // Expand the main post feed to reclaim the leftover space
   .archive {
+    padding-inline-end: 0;
+
     @include breakpoint($large) {
       width: calc(100% - #{$custom-sidebar-narrow});
     }
