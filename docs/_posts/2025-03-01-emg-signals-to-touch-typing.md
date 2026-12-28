@@ -40,7 +40,7 @@ sidebar:
 
 ---
 ## Overview
-{% include figure image_path="/assets/projects/emg2qwerty/emg2qwerty_teaser.png" caption="emg2qwerty from Meta (Sivakumar et al., 2024)"%}
+{% include figure image_path="/assets/projects/emg2qwerty/emg2qwerty_teaser.png" caption="Credit: 'emg2qwerty' from Meta (Sivakumar et al., 2024)"%}
 ### Motivation
 Those with disabilities can find difficulty with physically typing on a keyboard. Decoding and translating surface electromyography (sEMG) signals to text can allow a method for them to 'type', even without a physical keyboard.  
 
@@ -63,13 +63,13 @@ Meta's `emg2qwerty` Dataset and Model (Sivakumar et al., 2024).
 
 [Link to Github](https://github.com/tt219493/emg2qwerty)  
 
-* ...
 
 <!--
 #### Outline
 * ... 
 
 ### Summary of Results
+* ...
 
 ## Methodology
 ...
