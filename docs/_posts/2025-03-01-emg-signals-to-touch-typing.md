@@ -1,7 +1,7 @@
 ---
-title: "Translating EMG Signals to Typed Text using Deep Learning"
+title: "Translating sEMG Signals to Typed Text using Deep Learning"
 excerpt: |
-  Fine-tuning Meta's "emg2qwerty" model to replicate real-world usage for translating EMG signals to typed text and improving the baseline model's character error rate (CER) by 25%.
+  Fine-tuning Meta's baseline model from 'emg2qwerty' to replicate real-world signal translation and improving its character error rate (CER) by 25%.
 
 categories:
   - Deep Learning
@@ -18,7 +18,7 @@ sidebar:
     text: |
       <ul style="padding-left: 0; list-style-position: inside;">
         <li>Translate surface electromyography (sEMG) signals to typed text to imitate real-world usage.</li>
-        <li>Improve upon the character error rate (CER) of the baseline model provided by Meta's `emg2qwerty` project.</li>
+        <li>Improve upon the character error rate (CER) of the baseline model provided by Meta's 'emg2qwerty' project.</li>
         <li>Gain experience with implementation various deep learning models (CNNs, Transformers, LSTMs).</li>
       </ul>
       (Course project for EC ENGR C247: Neural Networks and Deep Learning @ UCLA)
@@ -40,36 +40,37 @@ sidebar:
 
 ---
 ## Overview
-{% include figure image_path="/assets/projects/emg2qwerty/emg2qwerty_teaser.png" %}
+{% include figure image_path="/assets/projects/emg2qwerty/emg2qwerty_teaser.png" caption="emg2qwerty from Meta (Sivakumar et al., 2024)"%}
 ### Motivation
 Those with disabilities can find difficulty with physically typing on a keyboard. Decoding and translating surface electromyography (sEMG) signals to text can allow a method for them to 'type', even without a physical keyboard.  
-(Originally: EC ENGR C247: Neural Networks and Deep Learning @ UCLA)
 
 ### Approach
 
 #### Goal
-This project focuses on replicating real-world application of sEMG translation. This will be achieved by improving upon Meta's baseline model from `emg2qwerty` and reducing the character error rate (CER). This project focuses on fine-tuning for one user.
+This project focuses on replicating real-world application of sEMG translation and fine-tuning for a single user. This will be achieved by improving upon Meta's baseline model from `emg2qwerty` and reducing the character error rate (CER) for a particular user's signals. 
 
 
 #### Skills
-* Fine-tuning of a pre-trained `Deep Learning` model in `Python`
+* Fine-tuning of a deep learning model in `Python`
 * Implementation of new architectures (LSTMs, CNNs, Transformers) using `PyTorch`
 
 
 #### Dataset
 Meta's `emg2qwerty` Dataset and Model (Sivakumar et al., 2024).
-[Meta's Repository](https://github.com/facebookresearch/emg2qwerty),
+[Repository](https://github.com/facebookresearch/emg2qwerty),
 [Paper](https://arxiv.org/abs/2410.20081)
 
-#### Outline
-* ... 
 
-### Summary of Results
 [Link to Github](https://github.com/tt219493/emg2qwerty)  
 
 * ...
 
 <!--
+#### Outline
+* ... 
+
+### Summary of Results
+
 ## Methodology
 ...
 
